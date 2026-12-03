@@ -66,3 +66,7 @@ lib/        — sdl2 library
 
 ## Status
 Actively developed — solo project, ongoing since October 2025.
+
+## License
+
+MIT License. See `LICENSE`.
